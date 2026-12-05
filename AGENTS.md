@@ -1,3 +1,5 @@
+Read TEAM.md first. It defines roles, the BRIEF format, and team rules for every task.
+
 # AGENTS.md
 
 Guidelines for AI agents working in this repository.
